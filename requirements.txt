@@ -1,0 +1,4 @@
+pydantic-ai
+nest_asyncio
+pydantic
+python-dotenv
